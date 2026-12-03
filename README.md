@@ -1,4 +1,4 @@
-### Hi there, I'm Joseph. 👋 <img align="right" src="https://komarev.com/ghpvc/?username=tytupoy" alt="joe" />
+### Hi there, I'm tytupoy. 👋 <img align="right" src="https://komarev.com/ghpvc/?username=tytupoy" alt="joe" />
 
 
 
